@@ -13,7 +13,7 @@ class City {
     }
 
     public function __toString(): string {
-        return $this->name . ' (' . $this->departmentName . ')';
+        return 'la ville de ' . $this->name . ' est dans le département ' . $this->departmentName ;
     }
 }
 
