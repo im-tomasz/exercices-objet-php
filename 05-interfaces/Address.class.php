@@ -14,6 +14,6 @@ class Address implements HasInfo{
 
     public function getInfo()
     {
-        return 'Adresse : ' . $this->number . $this->street . $this->city;
+        return 'Adresse : ' . $this->number . ' ' . $this->street . ' ' . $this->city;
     }
 }

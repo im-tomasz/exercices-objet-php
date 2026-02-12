@@ -12,6 +12,6 @@ class Phone implements HasInfo {
 
     public function getInfo()
     {
-        return 'Number : ' . $this->prefix . $this->number;
+        return 'Number : ' . $this->prefix . ' ' . $this->number;
     }
 }

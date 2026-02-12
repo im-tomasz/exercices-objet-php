@@ -29,15 +29,15 @@ class User implements HasInfo {
 
     public function isUserAdmin() {
         if($this->is_admin == true){
-            return $this->name . $this->surname . ' (admin)';
+            return $this->name . ' ' . $this->surname . 'est un administrateur';
         } else {
-            return $this->name . $this->surname ;
+            return $this->name .' ' . $this->surname . ' n"est pas un administrateur';
         }
     }
 
     public function getInfo()
     {
-        return $this->name . $this->surname . $this->address->getInfo() . $this->phone->getInfo() ;
+        return $this->name .' '. $this->surname .' '. $this->address->getInfo() .' '. $this->phone->getInfo() ;
     }
 
 
